@@ -3,6 +3,8 @@
 A designer changes something in Figma - a colour, a corner radius, a font size, the padding inside a
 card. A pull request appears in this repo with that value changed. Nobody typed a number.
 
+![The same settings screen in the Light, Dark and Ocean themes](docs/themes.png)
+
 Three themes - Light, Dark, Ocean - are Figma variable *modes*. Add a fourth mode in Figma and it
 shows up in the app with no code change.
 
@@ -19,7 +21,7 @@ Both sync routes pull all four.
 
 The only thing not synced is the font family and weight. See [section 2](#what-is-not-synced).
 
-Figma file: <https://www.figma.com/design/QFShnF5EA3cNl8afImTyuj/Untitled>
+Figma file: <https://www.figma.com/design/QFShnF5EA3cNl8afImTyuj>
 
 ---
 
