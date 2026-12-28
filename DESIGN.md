@@ -2,7 +2,7 @@
 
 Source of truth for how this app looks. Figma owns the values; this file owns the rules.
 
-Figma file: <https://www.figma.com/design/QFShnF5EA3cNl8afImTyuj/Untitled>
+Figma file: <https://www.figma.com/design/QFShnF5EA3cNl8afImTyuj>
 Theme frames: Light `2:67`, Dark `2:68`, Ocean `2:69`.
 
 ## Token pipeline

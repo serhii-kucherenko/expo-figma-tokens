@@ -71,7 +71,7 @@ Skip it and the run still passes, but the last step fails with
 `figma.config.json` holds the file key - the part of the Figma URL after `/design/`:
 
 ```
-https://www.figma.com/design/QFShnF5EA3cNl8afImTyuj/Untitled
+https://www.figma.com/design/QFShnF5EA3cNl8afImTyuj
                              ^^^^^^^^^^^^^^^^^^^^^^
 ```
 
